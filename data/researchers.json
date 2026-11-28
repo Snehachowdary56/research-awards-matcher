@@ -1,0 +1,630 @@
+[
+ {
+  "id": "R001",
+  "name": "Dr. Hiro Tremblay",
+  "faculty": "Human Kinetics",
+  "field": "Health",
+  "discipline": "kinesiology",
+  "phd_year": 2011,
+  "years_independent": 10,
+  "tenure_status": "tenured",
+  "citizenship": "work permit",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "kinesiology research"
+ },
+ {
+  "id": "R002",
+  "name": "Dr. Grace Patel",
+  "faculty": "Education",
+  "field": "SSH",
+  "discipline": "education",
+  "phd_year": 2013,
+  "years_independent": 11,
+  "tenure_status": "tenured",
+  "citizenship": "permanent resident",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "education research"
+ },
+ {
+  "id": "R003",
+  "name": "Dr. Farid Tremblay",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "biology",
+  "phd_year": 2007,
+  "years_independent": 18,
+  "tenure_status": "tenured",
+  "citizenship": "permanent resident",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "earth system science research"
+ },
+ {
+  "id": "R004",
+  "name": "Dr. Noah Mensah",
+  "faculty": "Education",
+  "field": "SSH",
+  "discipline": "education",
+  "phd_year": 1996,
+  "years_independent": 27,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "education research"
+ },
+ {
+  "id": "R005",
+  "name": "Dr. Noah Roy",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 2010,
+  "years_independent": 11,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R006",
+  "name": "Dr. Tara Fraser",
+  "faculty": "Business",
+  "field": "SSH",
+  "discipline": "economics",
+  "phd_year": 2022,
+  "years_independent": 1,
+  "tenure_status": "tenure-track",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "management research"
+ },
+ {
+  "id": "R007",
+  "name": "Dr. Jamal Dubois",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "civil engineering",
+  "phd_year": 2018,
+  "years_independent": 4,
+  "tenure_status": "tenure-track",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "civil engineering research"
+ },
+ {
+  "id": "R008",
+  "name": "Dr. Amara Jensen",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 2014,
+  "years_independent": 11,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R009",
+  "name": "Dr. Quinn Huang",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "chemistry",
+  "phd_year": 2007,
+  "years_independent": 18,
+  "tenure_status": "tenured",
+  "citizenship": "work permit",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "mathematics research"
+ },
+ {
+  "id": "R010",
+  "name": "Dr. Tara Ito",
+  "faculty": "Human Kinetics",
+  "field": "Health",
+  "discipline": "neuroscience",
+  "phd_year": 1990,
+  "years_independent": 33,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "neuroscience research"
+ },
+ {
+  "id": "R011",
+  "name": "Dr. Tara Singh",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "electrical engineering",
+  "phd_year": 2020,
+  "years_independent": 3,
+  "tenure_status": "tenure-track",
+  "citizenship": "permanent resident",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "mechanical engineering research"
+ },
+ {
+  "id": "R012",
+  "name": "Dr. Noah Ito",
+  "faculty": "Arts, Humanities and Social Sciences",
+  "field": "SSH",
+  "discipline": "economics",
+  "phd_year": 2009,
+  "years_independent": 16,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "psychology research"
+ },
+ {
+  "id": "R013",
+  "name": "Dr. Ben Khan",
+  "faculty": "Education",
+  "field": "SSH",
+  "discipline": "education",
+  "phd_year": 2010,
+  "years_independent": 13,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "education research"
+ },
+ {
+  "id": "R014",
+  "name": "Dr. Liam Ito",
+  "faculty": "Education",
+  "field": "SSH",
+  "discipline": "education",
+  "phd_year": 2007,
+  "years_independent": 14,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "education research"
+ },
+ {
+  "id": "R015",
+  "name": "Dr. Jamal Mensah",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "electrical engineering",
+  "phd_year": 1989,
+  "years_independent": 32,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "civil engineering research"
+ },
+ {
+  "id": "R016",
+  "name": "Dr. Kavya Fraser",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 1994,
+  "years_independent": 31,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R017",
+  "name": "Dr. Chen Khan",
+  "faculty": "Nursing",
+  "field": "Health",
+  "discipline": "nursing",
+  "phd_year": 2016,
+  "years_independent": 7,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "CIHR"
+  ],
+  "previous_awards": [],
+  "research_focus": "nursing research"
+ },
+ {
+  "id": "R018",
+  "name": "Dr. Isla Khan",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "mechanical engineering",
+  "phd_year": 2010,
+  "years_independent": 11,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "mechanical engineering research"
+ },
+ {
+  "id": "R019",
+  "name": "Dr. Noah Tremblay",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 1990,
+  "years_independent": 32,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R020",
+  "name": "Dr. Ben Ortiz",
+  "faculty": "Arts, Humanities and Social Sciences",
+  "field": "SSH",
+  "discipline": "history",
+  "phd_year": 2022,
+  "years_independent": 1,
+  "tenure_status": "tenure-track",
+  "citizenship": "permanent resident",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "economics research"
+ },
+ {
+  "id": "R021",
+  "name": "Dr. Divya Huang",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "computer science",
+  "phd_year": 1990,
+  "years_independent": 31,
+  "tenure_status": "tenure-track",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "earth system science research"
+ },
+ {
+  "id": "R022",
+  "name": "Dr. Divya Fraser",
+  "faculty": "Arts, Humanities and Social Sciences",
+  "field": "SSH",
+  "discipline": "english",
+  "phd_year": 2003,
+  "years_independent": 22,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "english research"
+ },
+ {
+  "id": "R023",
+  "name": "Dr. Priya Banerjee",
+  "faculty": "Business",
+  "field": "SSH",
+  "discipline": "economics",
+  "phd_year": 2002,
+  "years_independent": 22,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "economics research"
+ },
+ {
+  "id": "R024",
+  "name": "Dr. Amara Patel",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 1991,
+  "years_independent": 32,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R025",
+  "name": "Dr. Ben Evans",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "earth system science",
+  "phd_year": 1995,
+  "years_independent": 30,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "mathematics research"
+ },
+ {
+  "id": "R026",
+  "name": "Dr. Farid Khan",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "mechanical engineering",
+  "phd_year": 2010,
+  "years_independent": 12,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "mechanical engineering research"
+ },
+ {
+  "id": "R027",
+  "name": "Dr. Divya Evans",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "computer science",
+  "phd_year": 2012,
+  "years_independent": 13,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "computer science research"
+ },
+ {
+  "id": "R028",
+  "name": "Dr. Ben Wong",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 1991,
+  "years_independent": 32,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R029",
+  "name": "Dr. Amara Huang",
+  "faculty": "Nursing",
+  "field": "Health",
+  "discipline": "nursing",
+  "phd_year": 2022,
+  "years_independent": 1,
+  "tenure_status": "tenure-track",
+  "citizenship": "permanent resident",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "nursing research"
+ },
+ {
+  "id": "R030",
+  "name": "Dr. Noah Evans",
+  "faculty": "Science",
+  "field": "NSE",
+  "discipline": "mathematics",
+  "phd_year": 2008,
+  "years_independent": 15,
+  "tenure_status": "tenure-track",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "earth system science research"
+ },
+ {
+  "id": "R031",
+  "name": "Dr. Quinn Mensah",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "electrical engineering",
+  "phd_year": 2008,
+  "years_independent": 13,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "mechanical engineering research"
+ },
+ {
+  "id": "R032",
+  "name": "Dr. Ben Roy",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "civil engineering",
+  "phd_year": 1994,
+  "years_independent": 28,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "mechanical engineering research"
+ },
+ {
+  "id": "R033",
+  "name": "Dr. Jamal Tremblay",
+  "faculty": "Arts, Humanities and Social Sciences",
+  "field": "SSH",
+  "discipline": "english",
+  "phd_year": 1993,
+  "years_independent": 32,
+  "tenure_status": "tenure-track",
+  "citizenship": "permanent resident",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [
+   "ontario-era"
+  ],
+  "research_focus": "history research"
+ },
+ {
+  "id": "R034",
+  "name": "Dr. Rosa Banerjee",
+  "faculty": "Business",
+  "field": "SSH",
+  "discipline": "economics",
+  "phd_year": 1999,
+  "years_independent": 26,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "management research"
+ },
+ {
+  "id": "R035",
+  "name": "Dr. Isla Lavoie",
+  "faculty": "Law",
+  "field": "SSH",
+  "discipline": "law",
+  "phd_year": 2010,
+  "years_independent": 11,
+  "tenure_status": "tenured",
+  "citizenship": "work permit",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "law research"
+ },
+ {
+  "id": "R036",
+  "name": "Dr. Sami Roy",
+  "faculty": "Education",
+  "field": "SSH",
+  "discipline": "education",
+  "phd_year": 1997,
+  "years_independent": 25,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "education research"
+ },
+ {
+  "id": "R037",
+  "name": "Dr. Sami Fraser",
+  "faculty": "Human Kinetics",
+  "field": "Health",
+  "discipline": "kinesiology",
+  "phd_year": 2005,
+  "years_independent": 19,
+  "tenure_status": "tenured",
+  "citizenship": "permanent resident",
+  "grants": [],
+  "previous_awards": [],
+  "research_focus": "neuroscience research"
+ },
+ {
+  "id": "R038",
+  "name": "Dr. Noah Wong",
+  "faculty": "Arts, Humanities and Social Sciences",
+  "field": "SSH",
+  "discipline": "political science",
+  "phd_year": 2001,
+  "years_independent": 22,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "SSHRC"
+  ],
+  "previous_awards": [],
+  "research_focus": "psychology research"
+ },
+ {
+  "id": "R039",
+  "name": "Dr. Kavya Patel",
+  "faculty": "Human Kinetics",
+  "field": "Health",
+  "discipline": "kinesiology",
+  "phd_year": 2014,
+  "years_independent": 8,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "CIHR"
+  ],
+  "previous_awards": [],
+  "research_focus": "neuroscience research"
+ },
+ {
+  "id": "R040",
+  "name": "Dr. Hiro Huang",
+  "faculty": "Engineering",
+  "field": "NSE",
+  "discipline": "mechanical engineering",
+  "phd_year": 2001,
+  "years_independent": 22,
+  "tenure_status": "tenured",
+  "citizenship": "citizen",
+  "grants": [
+   "NSERC"
+  ],
+  "previous_awards": [],
+  "research_focus": "electrical engineering research"
+ }
+]
