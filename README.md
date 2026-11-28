@@ -12,7 +12,7 @@ A small **awards platform** that helps a research office link faculty researcher
 
 > **Researcher profiles are made up** (40 fictional people). No real personal information is used, in line with privacy guidelines. The award details are real but can change: always confirm on the sponsor's site before applying.
 
-**Open the page:** [docs/index.html](docs/index.html) (download and open in a browser, or via GitHub Pages if enabled) ·
+**Live site:** https://snehachowdary56.github.io/research-awards-matcher/ ·
 **Matches:** [docs/matches.csv](docs/matches.csv) · **Summary:** [docs/REPORT.md](docs/REPORT.md) ·
 **Example letters:** [docs/examples/](docs/examples/)
 
