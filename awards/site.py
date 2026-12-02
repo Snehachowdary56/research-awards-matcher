@@ -15,6 +15,7 @@ nav button[aria-selected=true]{background:var(--blue);color:#fff;border-color:va
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.filters label{font-size:13px;color:var(--muted)}
 select,input{padding:7px;border:1px solid var(--line);border-radius:6px;font-size:14px}
 .card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.letter{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.5;margin:0;background:#f7f8fa;padding:12px;border-radius:6px}
 .card h3{margin:0 0 4px;font-size:16px}.meta{font-size:13px;color:var(--muted)}
 .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line);margin-right:6px}
 .soon{color:var(--soon);border-color:var(--soon)}.past{color:var(--past)}.okb{color:var(--ok);border-color:var(--ok)}
@@ -55,7 +56,7 @@ function renderPerson(){
    ' · PhD '+r.phd_year+' · '+r.years_independent+' years in an independent position · '+(r.grants.join(', ')||'no tri-agency grant')+'</div></div>'+
    (mine.length?mine.map(a=>'<div class="card"><h3>'+esc(a.name)+'</h3><p>'+badge(a)+'</p></div>').join(''):'<p>No matches in the current list.</p>');
 }
-function tab(n){for(const t of ['awards-tab','people-tab','recognition-tab','checks-tab']){document.getElementById(t).classList.toggle('hidden',t!==n);
+function tab(n){for(const t of ['awards-tab','people-tab','recognition-tab','checks-tab','letters-tab']){document.getElementById(t).classList.toggle('hidden',t!==n);
   document.querySelector('[data-t='+t+']').setAttribute('aria-selected',t===n)}}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>tab(b.dataset.t));
 ['field','stage','q'].forEach(i=>document.getElementById(i).oninput=renderAwards);
@@ -65,7 +66,7 @@ renderAwards();renderPerson();
 """
 
 
-def build_page(awards, researchers, recognitions, today):
+def build_page(awards, researchers, recognitions, today, letters=None):
     matches = match.match_all(awards, researchers)
     flags = quality.freshness(awards, today)
     payload = {
@@ -81,6 +82,11 @@ def build_page(awards, researchers, recognitions, today):
     by_id = {a["id"]: a for a in awards}
     flag_html = "".join(f'<div class="flag"><b>{html.escape(by_id[aid]["name"])}</b>: {html.escape(msg)}</div>'
                         for aid, msg in flags)
+    letters = letters or {}
+    titles = {"reference_request": "1. Request for a reference letter", "follow_up": "2. Reminder to the referee",
+              "nomination_letter": "3. Nomination letter", "award_announcement": "4. Award announcement (when they win)"}
+    letters_html = "".join(f'<div class="card"><h3>{titles.get(k, k)}</h3><pre class="letter">{html.escape(v)}</pre></div>'
+                           for k, v in letters.items())
     recog_html = "".join(f'<div class="card"><h3>{html.escape(r["researcher"])}</h3><div class="meta">'
                          f'{html.escape(r["award"])} · {r["year"]}</div><p style="font-size:14px">'
                          f'{html.escape(r["note"])}</p></div>' for r in recognitions)
@@ -96,7 +102,8 @@ def build_page(awards, researchers, recognitions, today):
 <nav role="tablist"><button data-t="awards-tab" aria-selected="true">Award opportunities</button>
 <button data-t="people-tab" aria-selected="false">By researcher</button>
 <button data-t="recognition-tab" aria-selected="false">Recognition</button>
-<button data-t="checks-tab" aria-selected="false">Data checks ({len(flags)})</button></nav>
+<button data-t="checks-tab" aria-selected="false">Data checks ({len(flags)})</button>
+<button data-t="letters-tab" aria-selected="false">Letters</button></nav>
 <section id="awards-tab"><div class="filters">
 <label>Field<br><select id="field"><option value="">All</option><option value="NSE">Natural sciences and engineering</option>
 <option value="SSH">Social sciences and humanities</option><option value="Health">Health</option><option value="Arts">Arts</option></select></label>
@@ -106,6 +113,7 @@ def build_page(awards, researchers, recognitions, today):
 <p class="meta" id="count"></p><div id="awards"></div></section>
 <section id="people-tab" class="hidden"><label>Researcher <select id="person"></select></label><div id="personout"></div></section>
 <section id="recognition-tab" class="hidden"><p>Recent awards won by researchers (made-up examples).</p>{recog_html}</section>
+<section id="letters-tab" class="hidden"><p>Letter templates filled in automatically from the award and researcher details (made-up researcher). Staff review and edit each draft, then send it from Outlook; nothing is sent automatically.</p>{letters_html}</section>
 <section id="checks-tab" class="hidden"><p>Items to re-check so the list stays accurate and up to date.</p>{flag_html}</section>
 </main>
 <footer>Award details were gathered with an AI research assistant and each one was checked against the linked page (see each award's verified date). List last reviewed {today.isoformat()}; deadline countdowns use today's date.

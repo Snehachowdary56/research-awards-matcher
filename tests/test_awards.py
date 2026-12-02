@@ -137,3 +137,9 @@ def test_page_contains_data_and_no_raw_script_breaks():
     assert html.count("<script") == 2 and "Research Awards Platform" in html
     for a in AWARDS:
         assert a["source_url"] in html
+
+
+def test_letters_tab_shows_filled_letters():
+    page = build_page(AWARDS, make_researchers(), [], TODAY, {"reference_request": "Dear <Referee>, please write"})
+    assert "letters-tab" in page and "Request for a reference letter" in page
+    assert "Dear &lt;Referee&gt;, please write" in page  # letter text is escaped

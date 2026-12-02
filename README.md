@@ -59,7 +59,7 @@ What code can't judge, such as research excellence or finding a nominator, is li
 
 ## Tests
 
-18 tests cover:
+19 tests cover:
 - the award list (every entry complete, with an https source and a valid date);
 - each matching rule, using edge cases such as 10 versus 11 years and a PhD in 2015 versus 2016;
 - the freshness checks and deadline sorting;

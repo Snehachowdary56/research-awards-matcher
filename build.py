@@ -34,7 +34,6 @@ def main():
     matches = match.match_all(awards, researchers)
     out = ROOT / "docs"
     out.mkdir(exist_ok=True)
-    (out / "index.html").write_text(build_page(awards, researchers, RECOGNITIONS, today), encoding="utf-8")
     with open(out / "matches.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["award", "deadline", "researcher", "faculty", "reasons", "still to confirm"])
@@ -47,13 +46,16 @@ def main():
     ex_dir.mkdir(exist_ok=True)
     upcoming = [a for a in quality.upcoming(awards, today, 365) if matches[a["id"]]]
     # prefer an award with at least 14 days left; otherwise the latest one still open
+    letters = {}
     soon = [a for a in upcoming if (date.fromisoformat(a["deadline"]) - today).days >= 14] or \
         sorted(upcoming, key=lambda a: a["deadline"], reverse=True)
     if soon:
         a, r = soon[0], matches[soon[0]["id"]][0]["researcher"]
         vals = templates.values_for(a, r, today)
         for name in templates.NAMES:
-            (ex_dir / f"{name}.md").write_text(templates.fill(name, vals), encoding="utf-8")
+            letters[name] = templates.fill(name, vals)
+            (ex_dir / f"{name}.md").write_text(letters[name], encoding="utf-8")
+    (out / "index.html").write_text(build_page(awards, researchers, RECOGNITIONS, today, letters), encoding="utf-8")
     flags = quality.freshness(awards, today)
     n_match = sum(len(v) for v in matches.values())
     matched_people = {m["researcher"]["id"] for rows in matches.values() for m in rows}
