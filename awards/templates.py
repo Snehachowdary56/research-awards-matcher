@@ -8,12 +8,12 @@ NAMES = ["reference_request", "follow_up", "nomination_letter", "award_announcem
 
 
 def placeholders(name):
-    return sorted(set(re.findall(r"\{(\w+)\}", (TEMPLATES / f"{name}.md").read_text())))
+    return sorted(set(re.findall(r"\{(\w+)\}", (TEMPLATES / f"{name}.md").read_text(encoding="utf-8"))))
 
 
 def fill(name, values):
     """Fill a template; refuses to return text with an unfilled {placeholder}."""
-    text = (TEMPLATES / f"{name}.md").read_text()
+    text = (TEMPLATES / f"{name}.md").read_text(encoding="utf-8")
     missing = [p for p in placeholders(name) if p not in values]
     if missing:
         raise KeyError(f"{name}: missing values for {missing}")

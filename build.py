@@ -25,17 +25,17 @@ def main():
     ap.add_argument("--today", default="2026-12-02")
     args = ap.parse_args()
     today = date.fromisoformat(args.today)
-    awards = json.loads((ROOT / "data" / "awards.json").read_text())
+    awards = json.loads((ROOT / "data" / "awards.json").read_text(encoding="utf-8"))
     problems = quality.validate(awards)
     if problems:
         raise SystemExit("Fix the award list first:\n" + "\n".join(problems))
     researchers = make_researchers()
-    (ROOT / "data" / "researchers.json").write_text(json.dumps(researchers, indent=1))
+    (ROOT / "data" / "researchers.json").write_text(json.dumps(researchers, indent=1), encoding="utf-8")
     matches = match.match_all(awards, researchers)
     out = ROOT / "docs"
     out.mkdir(exist_ok=True)
-    (out / "index.html").write_text(build_page(awards, researchers, RECOGNITIONS, today))
-    with open(out / "matches.csv", "w", newline="") as fh:
+    (out / "index.html").write_text(build_page(awards, researchers, RECOGNITIONS, today), encoding="utf-8")
+    with open(out / "matches.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["award", "deadline", "researcher", "faculty", "reasons", "still to confirm"])
         for a in awards:
@@ -51,7 +51,7 @@ def main():
         a, r = soon[0], matches[soon[0]["id"]][0]["researcher"]
         vals = templates.values_for(a, r, today)
         for name in templates.NAMES:
-            (ex_dir / f"{name}.md").write_text(templates.fill(name, vals))
+            (ex_dir / f"{name}.md").write_text(templates.fill(name, vals), encoding="utf-8")
     flags = quality.freshness(awards, today)
     n_match = sum(len(v) for v in matches.values())
     matched_people = {m["researcher"]["id"] for rows in matches.values() for m in rows}
@@ -65,7 +65,7 @@ def main():
     for a in awards:
         lines.append(f"| {a['name']} | {a.get('deadline') or a['deadline_status']} | {len(matches[a['id']])} |")
     lines += ["", "## Data checks", ""] + [f"- **{aid}**: {msg}" for aid, msg in flags]
-    (out / "REPORT.md").write_text("\n".join(lines) + "\n")
+    (out / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{len(awards)} awards, {len(researchers)} researchers, {n_match} matches, "
           f"{len(matched_people)} researchers matched, {len(flags)} flags")
 
