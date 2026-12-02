@@ -45,8 +45,10 @@ def main():
     # example filled templates for the first upcoming award with a match
     ex_dir = out / "examples"
     ex_dir.mkdir(exist_ok=True)
-    soon = [a for a in quality.upcoming(awards, today, 365)
-            if matches[a["id"]] and (date.fromisoformat(a["deadline"]) - today).days >= 14]
+    upcoming = [a for a in quality.upcoming(awards, today, 365) if matches[a["id"]]]
+    # prefer an award with at least 14 days left; otherwise the latest one still open
+    soon = [a for a in upcoming if (date.fromisoformat(a["deadline"]) - today).days >= 14] or \
+        sorted(upcoming, key=lambda a: a["deadline"], reverse=True)
     if soon:
         a, r = soon[0], matches[soon[0]["id"]][0]["researcher"]
         vals = templates.values_for(a, r, today)

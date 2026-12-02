@@ -1,7 +1,7 @@
-Subject: Congratulations to Dr. Jamal Dubois: Arthur B. McDonald Fellowships
+Subject: Congratulations to Dr. Hiro Tremblay: Fellow of the Royal Society of Canada
 
-The University of Windsor congratulates Dr. Jamal Dubois of the Faculty of Engineering on receiving the Arthur B. McDonald Fellowships from NSERC.
+The University of Windsor congratulates Dr. Hiro Tremblay of the Faculty of Human Kinetics on receiving the Fellow of the Royal Society of Canada from Royal Society of Canada.
 
 [One paragraph on the research being recognized, written for a general audience.]
 
-Please join us in congratulating Jamal. Research awards and recognitions are listed on the University's awards page.
+Please join us in congratulating Hiro. Research awards and recognitions are listed on the University's awards page.

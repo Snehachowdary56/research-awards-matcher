@@ -1,14 +1,14 @@
-Subject: Nomination of Dr. Jamal Dubois for the Arthur B. McDonald Fellowships
+Subject: Nomination of Dr. Hiro Tremblay for the Fellow of the Royal Society of Canada
 
-To the Arthur B. McDonald Fellowships Selection Committee,
+To the Fellow of the Royal Society of Canada Selection Committee,
 
-It is my pleasure to nominate Dr. Jamal Dubois, Faculty of Engineering, University of Windsor, for the Arthur B. McDonald Fellowships.
+It is my pleasure to nominate Dr. Hiro Tremblay, Faculty of Human Kinetics, University of Windsor, for the Fellow of the Royal Society of Canada.
 
 1. Summary of the nominee's contribution
    [Two or three sentences on the most important achievement and why it matters.]
 
 2. How the nominee meets the criteria
-   Early-stage academic researchers in the natural sciences and engineering who have held an independent academic position for 10 years or less (as of December 14 of the competition year) and currently hold an NSERC grant. The window is extended for eligible delays in research. Institutions certify their support.
+   Distinguished Canadians with remarkable contributions in the arts, humanities and sciences. No minimum or maximum age; nominations must be initiated by RSC Fellows or Institutional Members.
    [Evidence for each criterion: publications, impact, recognition, training of students.]
 
 3. Impact beyond the field
