@@ -29,8 +29,9 @@ def check(award, r):
     lo, hi = STAGE_YEARS[award["career_stage"]]
     if award["career_stage"] != "any":
         ok = lo <= years_phd <= hi
-        out.append((ok, f"{years_phd} years since PhD fits {'an' if award['career_stage'][0] in 'aeiou' else 'a'} {award['career_stage']}-career award"
-                    if ok else f"{years_phd} years since PhD is outside a {award['career_stage']}-career award"))
+        art = "an" if award["career_stage"][0] in "aeiou" else "a"
+        out.append((ok, f"{years_phd} years since PhD fits {art} {award['career_stage']}-career award"
+                    if ok else f"{years_phd} years since PhD is outside {art} {award['career_stage']}-career award"))
     if "max_years_independent" in rules:
         ok = r["years_independent"] <= rules["max_years_independent"]
         out.append((ok, f"{r['years_independent']} years in an independent position "

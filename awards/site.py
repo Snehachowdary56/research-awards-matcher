@@ -16,6 +16,7 @@ nav button[aria-selected=true]{background:var(--blue);color:#fff;border-color:va
 select,input{padding:7px;border:1px solid var(--line);border-radius:6px;font-size:14px}
 .card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
 .letter{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.5;margin:0;background:#f7f8fa;padding:12px;border-radius:6px}
+.checks{list-style:none;padding-left:0;margin:6px 0 0}.checks li{padding:2px 0}.checks .yes{color:#1a6b34}.checks .no{color:#a3261b;font-weight:600}
 .card h3{margin:0 0 4px;font-size:16px}.meta{font-size:13px;color:var(--muted)}
 .badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;border:1px solid var(--line);margin-right:6px}
 .soon{color:var(--soon);border-color:var(--soon)}.past{color:var(--past)}.okb{color:var(--ok);border-color:var(--ok)}
@@ -49,12 +50,18 @@ function renderAwards(){
     m.map(x=>'<li><b>'+esc(x.name)+'</b> ('+esc(x.faculty)+'): '+x.reasons.map(esc).join('; ')+'</li>').join('')+
     '</ul><p class="meta">Still to confirm by a person: '+(D.confirm[a.id]||[]).map(esc).join('; ')+'</p></details></div>'}).join('');
 }
+function checklist(rid,aid){
+  return '<ul class="checks">'+D.checks[rid][aid].map(c=>'<li class="'+(c[0]?'yes':'no')+'">'+(c[0]?'\u2713 Yes: ':'\u2717 No: ')+esc(c[1])+'</li>').join('')+'</ul>';
+}
 function renderPerson(){
   const id=document.getElementById('person').value, r=D.researchers.find(x=>x.id===id);
   const mine=D.awards.filter(a=>(D.matches[a.id]||[]).some(x=>x.id===id));
   document.getElementById('personout').innerHTML='<div class="card"><h3>'+esc(r.name)+'</h3><div class="meta">'+esc(r.faculty)+' · '+esc(r.discipline)+
    ' · PhD '+r.phd_year+' · '+r.years_independent+' years in an independent position · '+(r.grants.join(', ')||'no tri-agency grant')+'</div></div>'+
-   (mine.length?mine.map(a=>'<div class="card"><h3>'+esc(a.name)+'</h3><p>'+badge(a)+'</p></div>').join(''):'<p>No matches in the current list.</p>');
+   '<h3 style="margin-top:18px">Possibly eligible ('+mine.length+')</h3>'+
+   (mine.length?mine.map(a=>'<div class="card"><h3>'+esc(a.name)+'</h3><p>'+badge(a)+'</p>'+checklist(r.id,a.id)+'</div>').join(''):'<p>No matches in the current list.</p>')+
+   '<h3 style="margin-top:18px">Not eligible, and why ('+(D.awards.length-mine.length)+')</h3>'+
+   D.awards.filter(a=>!mine.includes(a)).map(a=>'<div class="card"><h3>'+esc(a.name)+'</h3>'+checklist(r.id,a.id)+'</div>').join('');
 }
 function tab(n){for(const t of ['awards-tab','people-tab','recognition-tab','checks-tab','letters-tab']){document.getElementById(t).classList.toggle('hidden',t!==n);
   document.querySelector('[data-t='+t+']').setAttribute('aria-selected',t===n)}}
@@ -77,6 +84,9 @@ def build_page(awards, researchers, recognitions, today, letters=None):
                            "faculty": m["researcher"]["faculty"], "reasons": m["reasons"]} for m in rows]
                     for aid, rows in matches.items()},
         "confirm": {a["id"]: match.to_confirm(a) for a in awards},
+        # every check for every researcher and award, so the page can show why someone is NOT eligible too
+        "checks": {r["id"]: {a["id"]: [[ok, why] for ok, why in match.check(a, r)] for a in awards}
+                   for r in researchers},
     }
     soon = quality.upcoming(awards, today, 30)
     by_id = {a["id"]: a for a in awards}

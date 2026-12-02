@@ -143,3 +143,8 @@ def test_letters_tab_shows_filled_letters():
     page = build_page(AWARDS, make_researchers(), [], TODAY, {"reference_request": "Dear <Referee>, please write"})
     assert "letters-tab" in page and "Request for a reference letter" in page
     assert "Dear &lt;Referee&gt;, please write" in page  # letter text is escaped
+
+
+def test_page_includes_failed_checks_for_each_researcher():
+    page = build_page(AWARDS, make_researchers(), [], TODAY)
+    assert "Not eligible, and why" in page and '"checks"' in page
