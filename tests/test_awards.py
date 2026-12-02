@@ -9,7 +9,7 @@ from awards.researchers import make_researchers
 from awards.site import build_page
 
 ROOT = Path(__file__).resolve().parent.parent
-AWARDS = json.loads((ROOT / "data" / "awards.json").read_text())
+AWARDS = json.loads((ROOT / "data" / "awards.json").read_text(encoding="utf-8"))
 TODAY = date(2026, 11, 28)
 
 
