@@ -31,6 +31,8 @@ def values_for(award, researcher, today, sender=("Awards Platform Team", "Projec
     letter_due = max(deadline - timedelta(days=14), min(today + timedelta(days=7), deadline - timedelta(days=3)))
     return {
         "award_name": award["name"], "sponsor": award["sponsor"],
+        # skip "from <sponsor>" when the award name already says it (e.g. Fellow of the Royal Society of Canada)
+        "award_from": "" if award["sponsor"].lower() in award["name"].lower() else f" from {award['sponsor']}",
         "researcher_name": researcher["name"], "researcher_first": first,
         "faculty": f"Faculty of {researcher['faculty']}", "research_focus": researcher["research_focus"],
         "deadline": _d(deadline),

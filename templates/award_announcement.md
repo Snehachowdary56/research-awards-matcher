@@ -1,6 +1,6 @@
 Subject: Congratulations to {researcher_name}: {award_name}
 
-The University of Windsor congratulates {researcher_name} of the {faculty} on receiving the {award_name} from {sponsor}.
+The University of Windsor congratulates {researcher_name} of the {faculty} on receiving the {award_name}{award_from}.
 
 [One paragraph on the research being recognized, written for a general audience.]
 
