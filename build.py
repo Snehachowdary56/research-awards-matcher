@@ -1,6 +1,6 @@
 """Build the awards platform and reports.
 
-    python build.py            # uses the list's check date (2026-11-28)
+    python build.py            # uses the list's review date (2026-12-02)
     python build.py --today 2027-01-15
 """
 import argparse
@@ -22,7 +22,7 @@ RECOGNITIONS = [
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--today", default="2026-11-28")
+    ap.add_argument("--today", default="2026-12-02")
     args = ap.parse_args()
     today = date.fromisoformat(args.today)
     awards = json.loads((ROOT / "data" / "awards.json").read_text())

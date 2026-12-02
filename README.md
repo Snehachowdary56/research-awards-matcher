@@ -18,15 +18,21 @@ A small **awards platform** that helps a research office link faculty researcher
 
 ![Awards page](docs/screenshot.png)
 
-## Results (as of 2026-11-28)
+## Results (list reviewed 2026-12-02)
 
 | | |
 |---|---|
-| Awards in the list | 16 (12 verified on the sponsor's own website, 4 from university research office pages) |
+| Awards in the list | 16 (11 verified on the sponsor's own website, 5 from university research office pages) |
 | Researchers (fictional) | 40, every one matched to at least one award |
 | Researcher-award matches | 199 |
-| Deadlines in the next 30 days | 7 (NSERC prizes Nov 30 and Dec 14, Royal Society of Canada Dec 14–15) |
-| Items flagged to re-check | 10 (for example, the Molson Prizes page still shows a 2024 deadline) |
+| Deadlines in the next 30 days | 3 (NSERC McDonald Fellowships Dec 14, Royal Society of Canada Dec 14–15) |
+| Items flagged to re-check | 15 (for example, the 4 NSERC prizes closed on Nov 30 and the next cycle's date is not posted yet) |
+
+**Re-check on 2026-12-02:** the Molson Prizes deadline was updated from 2024 to **October 7, 2026**, found on
+university research office pages because the Canada Council page still shows 2024 (so its source is now marked
+secondary). SSHRC Impact Awards: the 2027 competition is expected to launch in December 2026 with changed categories.
+Killam Prizes (May 28, 2026) and Ontario ERA (Round 20 pending launch) confirmed unchanged.
+The awards page counts days to each deadline from the viewer's own date, so countdowns stay correct.
 
 ## How the data was collected and checked
 

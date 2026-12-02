@@ -27,7 +27,7 @@ a{color:var(--blue)}footer{color:var(--muted);font-size:12px;padding:16px 28px;b
 
 JS = """
 const D = JSON.parse(document.getElementById('data').textContent);
-const today = new Date(D.today + 'T00:00:00');
+const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); // countdowns use the viewer's date
 function days(d){return Math.round((new Date(d+'T00:00:00')-today)/86400000)}
 function badge(a){ if(!a.deadline) return '<span class="badge">'+a.deadline_status+'</span>';
   const n=days(a.deadline); if(n<0) return '<span class="badge past">Closed '+a.deadline+' ('+a.deadline_status+')</span>';
@@ -108,7 +108,7 @@ def build_page(awards, researchers, recognitions, today):
 <section id="recognition-tab" class="hidden"><p>Recent awards won by researchers (made-up examples).</p>{recog_html}</section>
 <section id="checks-tab" class="hidden"><p>Items to re-check so the list stays accurate and up to date.</p>{flag_html}</section>
 </main>
-<footer>Award details were gathered with an AI research assistant and each one was checked against the linked page on {today.isoformat()}.
+<footer>Award details were gathered with an AI research assistant and each one was checked against the linked page (see each award's verified date). List last reviewed {today.isoformat()}; deadline countdowns use today's date.
 Always confirm on the sponsor's official site before applying. Researcher profiles are fictional.</footer>
 <script type="application/json" id="data">{data}</script><script>{JS}</script></body></html>
 """
